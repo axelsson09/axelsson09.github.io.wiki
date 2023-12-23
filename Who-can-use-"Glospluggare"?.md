@@ -1,1 +1,3 @@
 # Who can use "Glospluggare"?
+
+Glospluggare is designed to be inclusive, welcoming a diverse range of users. Whether you are a beginner, language enthusiast, or seasoned polyglot, the program caters to your linguistic needs. From students looking to expand their language skills to professionals engaged in cross-cultural communication, Glospluggare adapts to various proficiency levels and learning objectives.
